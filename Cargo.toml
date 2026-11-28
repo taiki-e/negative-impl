@@ -25,7 +25,7 @@ quote = "1.0.35"
 syn = { version = "3", default-features = false, features = ["parsing", "printing", "proc-macro", "full"] }
 
 [dev-dependencies]
-static_assertions = "1"
+taiki-e-test-helper = "0.1"
 
 [lints]
 workspace = true
